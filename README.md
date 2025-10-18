@@ -18,7 +18,7 @@ Ensure you have JDK 11 installed.
 
 ## Run Redis with Docker Compose
 ```bash
-docker-compose up --build
+docker-compose up
 ```
 
 ## Notes
