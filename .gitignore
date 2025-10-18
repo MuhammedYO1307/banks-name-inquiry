@@ -1,0 +1,14 @@
+.gradle
+/build
+/.idea
+/.gradle
+/.vscode
+/.classpath
+/.project
+/.settings
+/out
+/.DS_Store
+*.iml
+.gradle/
+local.properties
+Dockerfile
