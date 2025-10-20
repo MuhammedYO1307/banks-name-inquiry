@@ -24,7 +24,7 @@ fun Application.bankRoutes() {
                 logger.error(e) { "Error fetching banks: ${e.message}" }
                 call.respond(
                     HttpStatusCode.InternalServerError,
-                    mapOf("error" to "Failed to fetch banks", "message" to e.message)
+                    mapOf("error" to "Failed to fetch banks", "message" to "Internal Server Error occurred")
                 )
             }
         }
